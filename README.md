@@ -1,10 +1,10 @@
-# 3DDroplets-Stress-Plugin--ImageJ
+# imagej-droplet-stress-3d
 
 
 # Installation avec Maven
 
 ```bash
-cd 3DDroplets-Stress-Plugin--ImageJ
+cd imagej-droplet-stress-3d
 mvn clean install
 ```
 

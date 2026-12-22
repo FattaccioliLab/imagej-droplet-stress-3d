@@ -12,13 +12,13 @@
 		<relativePath />
 	</parent>
 
-	<groupId>com.mycompany</groupId>
+	<groupId>fr.sorbonne-universite</groupId>
 	<artifactId>3DDropletsStress</artifactId>
 	<version>0.1.0-SNAPSHOT</version>
 
 	<name>3D Droplets Stress</name>                                               
 	<description>A Maven project implementing an ImageJ command.</description> 
-	<url>https://github.com/FattaccioliLab/3DDroplets-Stress-Plugin--ImageJ/</url>                   
+	<url>https://github.com/FattaccioliLab/imagej-droplet-stress-3d/</url>                   
 	<inceptionYear>2024</inceptionYear>                                       
 	<organization>
 		<name>Cédiflo</name>           
